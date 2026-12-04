@@ -206,6 +206,10 @@ fun MobileGameScreen(viewModel: BaseGameScreenViewModel) {
             }
         }
 
+        Box(modifier = Modifier.fillMaxSize()) {
+            RtcOverlay(viewModel)
+        }
+
         val isLoading =
             viewModel.loadingState
                 .collectAsState(true)
